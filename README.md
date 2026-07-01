@@ -33,12 +33,11 @@ Tulip Bloom is an Augmented Reality project built using OpenCV and MediaPipe. Th
 ## Folder Structure
 
 ```text
-TulipBloom/
+TulipBloomcode/
 │
-├── bloom.ipynb
+├── TulipsBloom.ipynb
 ├── assets/
 │   └── tulips/
-├── screenshots/
 └── README.md
 ```
 
